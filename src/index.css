@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --void-black: #080B14;
+    --deep-navy: #0C1427;
+    --electric-cyan: #00E5FF;
+    --core-gold: #FFB800;
+    --plasma-violet: #8B5CF6;
+    --nebula-pink: #FF2D78;
+    --star-white: #E8F4FF;
+    --dim-white: #8A9BB3;
+
+    --background: 220 30% 6%;
+    --foreground: 210 40% 95%;
+    --card: 220 35% 10%;
+    --card-foreground: 210 40% 95%;
+    --popover: 220 35% 10%;
+    --popover-foreground: 210 40% 95%;
+    --primary: 45 100% 50%;
+    --primary-foreground: 220 30% 6%;
+    --secondary: 220 35% 10%;
+    --secondary-foreground: 210 40% 95%;
+    --muted: 220 20% 15%;
+    --muted-foreground: 215 20% 60%;
+    --accent: 186 100% 50%;
+    --accent-foreground: 220 30% 6%;
+    --destructive: 340 100% 50%;
+    --destructive-foreground: 210 40% 95%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 186 100% 50%;
+    --radius: 0.625rem;
+  }
+
+  body {
+    background-color: var(--void-black);
+    color: var(--star-white);
+    font-family: 'Noto Sans SC', 'PingFang SC', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-core-gold text-void-black font-bold px-7 py-3 rounded-[10px] transition-all duration-300 ease-smooth;
+  }
+  .btn-primary:hover {
+    @apply scale-[1.04];
+    box-shadow: 0 0 20px rgba(255, 184, 0, 0.3);
+  }
+
+  .btn-secondary {
+    @apply bg-transparent text-star-white border border-white/20 font-bold px-7 py-3 rounded-[10px] transition-all duration-300 ease-smooth;
+  }
+  .btn-secondary:hover {
+    @apply border-electric-cyan text-electric-cyan;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.15);
+  }
+
+  .btn-energy {
+    @apply bg-electric-cyan text-void-black font-bold px-7 py-3 rounded-[10px] transition-all duration-300 ease-smooth;
+  }
+  .btn-energy:hover {
+    @apply scale-[1.04];
+    box-shadow: 0 0 24px rgba(0, 229, 255, 0.4);
+  }
+
+  .holo-card {
+    background: linear-gradient(145deg, rgba(12, 20, 39, 0.9) 0%, rgba(8, 11, 20, 0.95) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    padding: 24px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .holo-card:hover {
+    border-color: rgba(0, 229, 255, 0.15);
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.05);
+    transform: translateY(-4px);
+  }
+
+  .data-panel {
+    background: rgba(12, 20, 39, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 229, 255, 0.08);
+    border-radius: 12px;
+  }
+
+  .energy-gradient-bg {
+    background: linear-gradient(135deg, #00E5FF 0%, #8B5CF6 50%, #FFB800 100%);
+  }
+
+  .field-gradient-bg {
+    background: radial-gradient(circle at center, #00E5FF22 0%, #080B14 70%);
+  }
+}
